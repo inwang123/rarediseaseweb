@@ -21,9 +21,9 @@ export const boardOfDirectors = [
   },
   {
     name: "Ashley Budd",
-    role: "Secretary",
-    img: "",
-    bio: "Bio coming soon.",
+    role: "Secretary, Adventure Fundraising Specialist",
+    img: "/images/team/ashley_budd_bio.jpg",
+    bio: "Ashley is a passionate middle school science teacher, outdoor enthusiast, and mom of four who believes adventure can be a powerful way to bring people together for a cause. After climbing Mount Kilimanjaro alongside the Climb 4 Rare team, she was inspired to use her love of adventure to help children with rare diseases. As a Campaign Director for Climb 4 Rare, Ashley plans community hikes, fundraising campaigns, and adventure trips that not only raise money for the cause, but also build a community that cares. Whether climbing mountains or teaching teenagers, Ashley loves a good challenge . . . and is excited to take on an even bigger one: helping children with rare diseases.",
   },
   {
     name: "Emma Luptak",
@@ -43,9 +43,12 @@ export const boardOfDirectors = [
     img: "/images/team/talisha_christiansen_bio.jpg",
     bio: "Bio coming soon.",
   },
+];
+
+export const scientificAdvisoryBoard = [
   {
     name: "Samantha Behunin",
-    role: "Board Member",
+    role: "Scientific Advisor",
     img: "/images/team/Samantha.png",
     bio: "Dr. Samantha Behunin is a physiologist with a PhD in physiology and a minor in pharmacology. Her doctoral research focused on cardiovascular biophysics and metabolism. Drawn to the study of cellular energetics, she went on to complete a fellowship in translational cancer biology, where she investigated cellular energetics in non-small cell lung cancer. She currently works with The Lost Enzyme Project, where she has been establishing a genomic analysis program that integrates cutting-edge genomic technologies into biomedical research and patient-focused studies. Leveraging her expertise as a Patient Identification Specialist alongside her background in physiology, pharmacology, and molecular biology, she is actively applying these tools to identify new Beta-Mannosidosis patients, advancing both diagnosis and research into this rare condition. Outside of her professional pursuits, Dr. Behunin is a devoted mother and wife, with her family serving as her greatest source of inspiration and fulfillment.",
   },
@@ -85,12 +88,6 @@ export const marketingTeam = [
     role: "Adventure Fundraising Specialist",
     img: "/images/team/caitlin_baker_bio.png",
     bio: "Caitlin is an adventurer, mother of three, and passionate advocate for bringing people together through meaningful experiences. She holds a degree in Family Life Studies from Utah State University and has explored trails from Utah's mountains to Mount Kilimanjaro. As an Adventure Fundraising Specialist with Children's Rare Disease Alliance, Caitlin combines her love of the outdoors with a deeply personal connection to the rare disease community. After losing her father to a rare cancer as a teenager, she understands the importance of research, treatment, and support for affected families. Through hikes, retreats, and other outdoor experiences, she works to build community and raise funds for rare disease research and support.",
-  },
-  {
-    name: "Ashley Budd",
-    role: "Adventure Campaign Director",
-    img: "/images/team/ashley_budd_bio.jpg",
-    bio: "Ashley is a passionate middle school science teacher, outdoor enthusiast, and mom of four who believes adventure can be a powerful way to bring people together for a cause. After climbing Mount Kilimanjaro alongside the Climb 4 Rare team, she was inspired to use her love of adventure to help children with rare diseases. As a Campaign Director for Climb 4 Rare, Ashley plans community hikes, fundraising campaigns, and adventure trips that not only raise money for the cause, but also build a community that cares. Whether climbing mountains or teaching teenagers, Ashley loves a good challenge . . . and is excited to take on an even bigger one: helping children with rare diseases.",
   },
 ];
 

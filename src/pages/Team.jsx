@@ -3,6 +3,7 @@ import PageBanner from "../components/PageBanner";
 import { TeamSection, BioModal } from "../components/TeamParts";
 import {
   boardOfDirectors,
+  scientificAdvisoryBoard,
   strategicAdvisoryBoard,
   marketingTeam,
   otherTeam,
@@ -20,6 +21,12 @@ export default function Team() {
         <TeamSection
           title="Board of Directors"
           members={boardOfDirectors}
+          onSelect={setSelected}
+        />
+
+        <TeamSection
+          title="Scientific Advisory Board"
+          members={scientificAdvisoryBoard}
           onSelect={setSelected}
         />
 
