@@ -8,6 +8,12 @@ export const boardOfDirectors = [
     bio: "Erin Hubbard is the Co-Founder and Board Chair of the Children's Rare Disease Alliance. She is a wife and mother of five, including her youngest daughter, Skylar, who lives with Beta-mannosidosis, an ultra-rare lysosomal storage disorder. Erin also co-founded The Lost Enzyme Project and is passionate about accelerating treatment development and supporting families affected by rare diseases.",
   },
   {
+    name: "Christina Hoskin",
+    role: "Vice Chair & Marketing Director",
+    img: "/images/team/Christina_Hoskin_bio.jpg",
+    bio: "Christina Hoskin earned her BA in Broadcast Journalism from Brigham Young University. Her 20+-year career in media includes working as a news producer, reporter and anchor for radio and television, as well as in a variety of PR and marketing roles. Most recently she completed a 5-year stint as adjunct faculty where she taught Social Media Marketing Concepts for BYU-I. In her free time, she and her husband enjoy traveling and spending as much time as possible with their gaggle of (practically perfect) grandchildren. ",
+  },
+  {
     name: "Nathan Hubbard",
     role: "Co-founder and Treasurer",
     img: "/images/team/Nathan.jpg",
@@ -15,32 +21,25 @@ export const boardOfDirectors = [
   },
   {
     name: "Emma Luptak",
-    role: "Executive Director, Board Member",
+    role: "Program Manager, Board Member",
     img: "/images/team/Emma.png",
     bio: "Emma Luptak is the Executive Director and Board Member of the Children's Rare Disease Alliance, where she builds partnerships that transform everyday generosity into critical funding for rare disease research. She also serves as the Program Manager and Patient Advocacy Specialist for the Lost Enzyme Project, a nonprofit dedicated to raising awareness and advancing the development of treatment for Beta-mannosidosis, an ultra-rare lysosomal storage disorder. Emma graduated from the University of Wisconsin-Madison in 2025 and is currently pursuing her Master of Public Health in Health Policy and Administration at the University of Illinois Chicago. She is driven by a deep commitment to ensuring families have the guidance, resources, and advocacy they need to navigate their rare disease journey and to help accelerate the path toward effective treatments.",
   },
+  {
+    name: "Talisha Christiansen",
+    role: "Board Member",
+    img: "/images/team/Talisha_bio.jpg",
+    bio: "Talisha Christiansen is a dedicated community advocate with a passion for serving others and improving the lives of individuals with disabilities. She earned her degree in Equine Science from Utah State University, specializing in adaptive and therapeutic riding. With nearly a decade of experience as an adaptive riding instructor, Talisha has helped individuals with physical disabilities build confidence, independence, and meaningful connections through equine-assisted activities.\nTalisha also brings nonprofit board experience, having supported fundraising initiatives and programs dedicated to expanding access to therapeutic riding services. Outside of her professional and volunteer work, she enjoys spending time with her children, caring for animals, and exploring the outdoors. She believes deeply in the healing power of nature, community, and service."
+  }
+];
+
+export const scientificAdvisoryBoard = [
   {
     name: "Samantha Behunin",
     role: "Board Member",
     img: "/images/team/Samantha.png",
     bio: "Dr. Samantha Behunin is a physiologist with a PhD in physiology and a minor in pharmacology. Her doctoral research focused on cardiovascular biophysics and metabolism. Drawn to the study of cellular energetics, she went on to complete a fellowship in translational cancer biology, where she investigated cellular energetics in non-small cell lung cancer. She currently works with The Lost Enzyme Project, where she has been establishing a genomic analysis program that integrates cutting-edge genomic technologies into biomedical research and patient-focused studies. Leveraging her expertise as a Patient Identification Specialist alongside her background in physiology, pharmacology, and molecular biology, she is actively applying these tools to identify new Beta-Mannosidosis patients, advancing both diagnosis and research into this rare condition. Outside of her professional pursuits, Dr. Behunin is a devoted mother and wife, with her family serving as her greatest source of inspiration and fulfillment.",
   },
-  {
-    name: "Christina Hoskin",
-    role: "Vice Chair & Marketing Director",
-    img: "/images/team/Christina_Hoskin_bio.jpg",
-    bio: "Christina Hoskin earned her BA in Broadcast Journalism from Brigham Young University. Her 20+-year career in media includes working as a news producer, reporter and anchor for radio and television, as well as in a variety of PR and marketing roles. Most recently she completed a 5-year stint as adjunct faculty where she taught Social Media Marketing Concepts for BYU-I. In her free time, she and her husband enjoy traveling and spending as much time as possible with their gaggle of (practically perfect) grandchildren. ",
-  },
-];
-
-export const strategicAdvisoryBoard = [
-  {
-    name: "Greg Jensen",
-    role: "",
-    img: "",
-    bio: "Bio coming soon.",
-  },
-
 ]
 
 export const marketingTeam = [
@@ -97,7 +96,7 @@ export const communityCommittee = [
   },
   {
     name: "Emily Tingey",
-    role: "Community Action Committee",
+    role: "AGS Specialist, Outreach",
     img: null,
     bio: "Bio coming soon.",
   },
@@ -118,7 +117,7 @@ export const outreachCommittee = [
   },
   {
     name: "Emily Tingey",
-    role: "Outreach and Service Committee Member",
+    role: "AGS Specialist",
     img: null,
     bio: "Bio coming soon.",
   },
