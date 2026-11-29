@@ -4,7 +4,6 @@ import { TeamSection, BioModal } from "../components/TeamParts";
 import {
   boardOfDirectors,
   scientificAdvisoryBoard,
-  strategicAdvisoryBoard,
   marketingTeam,
   otherTeam,
   outreachCommittee,
@@ -27,12 +26,6 @@ export default function Team() {
         <TeamSection
           title="Scientific Advisory Board"
           members={scientificAdvisoryBoard}
-          onSelect={setSelected}
-        />
-
-        <TeamSection
-          title="Strategic Advisory Board"
-          members={strategicAdvisoryBoard}
           onSelect={setSelected}
         />
 
