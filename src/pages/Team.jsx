@@ -24,7 +24,7 @@ export default function Team() {
         />
 
         <TeamSection
-          title="Strategic Advisory Board"
+          title="Scientific Advisory Board"
           members={scientificAdvisoryBoard}
           onSelect={setSelected}
         />
