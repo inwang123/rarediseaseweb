@@ -3,19 +3,19 @@
 export const boardOfDirectors = [
   {
     name: "Erin Hubbard",
-    role: "Co-founder and Board Chair",
+    role: "Co-founder, President ",
     img: "/images/team/Erin.jpg",
     bio: "Erin Hubbard is the Co-Founder and Board Chair of the Children's Rare Disease Alliance. She is a wife and mother of five, including her youngest daughter, Skylar, who lives with Beta-mannosidosis, an ultra-rare lysosomal storage disorder. Erin also co-founded The Lost Enzyme Project and is passionate about accelerating treatment development and supporting families affected by rare diseases.",
   },
   {
     name: "Christina Hoskin",
-    role: "Vice Chair & Marketing Director",
+    role: "Vice President",
     img: "/images/team/Christina_Hoskin_bio.jpg",
     bio: "Christina Hoskin earned her BA in Broadcast Journalism from Brigham Young University. Her 20+-year career in media includes working as a news producer, reporter and anchor for radio and television, as well as in a variety of PR and marketing roles. Most recently she completed a 5-year stint as adjunct faculty where she taught Social Media Marketing Concepts for BYU-I. In her free time, she and her husband enjoy traveling and spending as much time as possible with their gaggle of (practically perfect) grandchildren. ",
   },
   {
     name: "Nathan Hubbard",
-    role: "Co-founder and Treasurer",
+    role: "Co-founder, Board Member",
     img: "/images/team/Nathan.jpg",
     bio: "Nathan is a seasoned tax executive with over 15 years of experience leading global transfer pricing functions in high-tech multinational environments. He specializes in developing and executing comprehensive transfer pricing strategies that align with functional/IP operating models, support business expansion, and mitigate risks amid evolving international tax landscapes. He's also passionate about rare diseases and excited to lend his financial and tax expertise to CRDA.",
   },
@@ -54,6 +54,21 @@ export const scientificAdvisoryBoard = [
   },
 ];
 
+export const strategicAdvisoryBoard = [
+  {
+    name: "Greg Jensen",
+    role: "Strategic Advisor",
+    img: null,
+    bio: null
+  },
+  {
+    name: "Jeremy Grant",
+    role: "Strategic Advisor",
+    img: null,
+    bio: null
+  },
+];
+
 export const marketingTeam = [
   {
     name: "Ivy Lee",
@@ -81,27 +96,6 @@ export const marketingTeam = [
   },
 ];
 
-export const communityCommittee = [
-  {
-    name: "Whisper Gale",
-    role: "Community Action Committee",
-    img: null,
-    bio: "Bio coming soon.",
-  },
-  {
-    name: "Cassie Fakatoumafi",
-    role: "Community Action Committee",
-    img: null,
-    bio: "Bio coming soon.",
-  },
-  {
-    name: "Emily Tingey",
-    role: "AGS Specialist, Outreach",
-    img: null,
-    bio: "Bio coming soon.",
-  },
-];
-
 export const outreachCommittee = [
   {
     name: "Whisper Gale",
@@ -117,7 +111,7 @@ export const outreachCommittee = [
   },
   {
     name: "Emily Tingey",
-    role: "AGS Specialist",
+    role: "Outreach and Service Committee Member, AGS Specialist",
     img: null,
     bio: "Bio coming soon.",
   },
@@ -140,6 +134,12 @@ export const otherTeam = [
     name: "George Yeh",
     role: "Website Designer & Developer",
     img: "/images/team/george_bio.png",
+    bio: "Bio coming soon.",
+  },
+  {
+    name: "Matt Budd",
+    role: "Website Designer & Developer",
+    img: null,
     bio: "Bio coming soon.",
   },
   {
