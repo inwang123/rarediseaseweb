@@ -20,6 +20,18 @@ export const boardOfDirectors = [
     bio: "Nathan is a seasoned tax executive with over 15 years of experience leading global transfer pricing functions in high-tech multinational environments. He specializes in developing and executing comprehensive transfer pricing strategies that align with functional/IP operating models, support business expansion, and mitigate risks amid evolving international tax landscapes. He's also passionate about rare diseases and excited to lend his financial and tax expertise to CRDA.",
   },
   {
+    name: "Branden Bailey",
+    role: "Treasurer",
+    img: "",
+    bio: "Bio coming soon.",
+  },
+  {
+    name: "Ashley Budd",
+    role: "Secretary, Adventure Fundraising Specialist",
+    img: "/images/team/ashley_budd_bio.jpg",
+    bio: "Ashley is a passionate middle school science teacher, outdoor enthusiast, and mom of four who believes adventure can be a powerful way to bring people together for a cause. After climbing Mount Kilimanjaro alongside the Climb 4 Rare team, she was inspired to use her love of adventure to help children with rare diseases. As a Campaign Director for Climb 4 Rare, Ashley plans community hikes, fundraising campaigns, and adventure trips that not only raise money for the cause, but also build a community that cares. Whether climbing mountains or teaching teenagers, Ashley loves a good challenge . . . and is excited to take on an even bigger one: helping children with rare diseases.",
+  },
+  {
     name: "Emma Luptak",
     role: "Program Manager, Board Member",
     img: "/images/team/Emma.png",
@@ -30,17 +42,17 @@ export const boardOfDirectors = [
     role: "Board Member",
     img: "/images/team/Talisha_bio.jpg",
     bio: "Talisha Christiansen is a dedicated community advocate with a passion for serving others and improving the lives of individuals with disabilities. She earned her degree in Equine Science from Utah State University, specializing in adaptive and therapeutic riding. With nearly a decade of experience as an adaptive riding instructor, Talisha has helped individuals with physical disabilities build confidence, independence, and meaningful connections through equine-assisted activities.\nTalisha also brings nonprofit board experience, having supported fundraising initiatives and programs dedicated to expanding access to therapeutic riding services. Outside of her professional and volunteer work, she enjoys spending time with her children, caring for animals, and exploring the outdoors. She believes deeply in the healing power of nature, community, and service."
-  }
+  },
 ];
 
 export const scientificAdvisoryBoard = [
   {
     name: "Samantha Behunin",
-    role: "Board Member",
+    role: "Scientific Advisor",
     img: "/images/team/Samantha.png",
     bio: "Dr. Samantha Behunin is a physiologist with a PhD in physiology and a minor in pharmacology. Her doctoral research focused on cardiovascular biophysics and metabolism. Drawn to the study of cellular energetics, she went on to complete a fellowship in translational cancer biology, where she investigated cellular energetics in non-small cell lung cancer. She currently works with The Lost Enzyme Project, where she has been establishing a genomic analysis program that integrates cutting-edge genomic technologies into biomedical research and patient-focused studies. Leveraging her expertise as a Patient Identification Specialist alongside her background in physiology, pharmacology, and molecular biology, she is actively applying these tools to identify new Beta-Mannosidosis patients, advancing both diagnosis and research into this rare condition. Outside of her professional pursuits, Dr. Behunin is a devoted mother and wife, with her family serving as her greatest source of inspiration and fulfillment.",
   },
-]
+];
 
 export const marketingTeam = [
   {
@@ -56,12 +68,6 @@ export const marketingTeam = [
     bio: "Charlie is an honor student gearing up for his senior year of high school, where his sharp intellect and relentless work ethic have earned him many awards already. He's the kind of leader who balances rigorous academics with genuine enthusiasm for school life.",
   },
   {
-    name: "Laurel Gregier",
-    role: "HSPD1 Specialist",
-    img: "/images/team/Laurel_bio.jpg",
-    bio: "Laurel is a CS/CL Behavioral Specialist who lives in Montana with her husband and her two sons. In 2014, her eldest son, Oliver, was diagnosed with Beta-mannosidosis—marking the beginning of Laurel's journey in rare disease advocacy. Oliver was later diagnosed with HSPD1, an even rarer mitochondrial disorder. Laurelhas remained deeply committed to advancing awareness, inclusion, advocacy and treatment for Beta-mannosidosis and HSPD1. She serves on the Board of Directors for the International Society for Mannosidosis and Related Diseases (ISMRD) and co-founded The Lost Enzyme Project (TLEP) alongside other U.S. families affected by Beta-mannosidosis.",
-  },
-  {
     name: "Jayda Lee",
     role: "Outreach and Marketing Specialist",
     img: "/images/team/Jayda_bio.jpg",
@@ -72,12 +78,6 @@ export const marketingTeam = [
     role: "Adventure Fundraising Specialist",
     img: "/images/team/caitlin_baker_bio.png",
     bio: "Caitlin is an adventurer, mother of three, and passionate advocate for bringing people together through meaningful experiences. She holds a degree in Family Life Studies from Utah State University and has explored trails from Utah's mountains to Mount Kilimanjaro. As an Adventure Fundraising Specialist with Children's Rare Disease Alliance, Caitlin combines her love of the outdoors with a deeply personal connection to the rare disease community. After losing her father to a rare cancer as a teenager, she understands the importance of research, treatment, and support for affected families. Through hikes, retreats, and other outdoor experiences, she works to build community and raise funds for rare disease research and support.",
-  },
-  {
-    name: "Ashley Budd",
-    role: "Adventure Campaign Director",
-    img: "/images/team/ashley_budd_bio.jpg",
-    bio: "Ashley is a passionate middle school science teacher, outdoor enthusiast, and mom of four who believes adventure can be a powerful way to bring people together for a cause. After climbing Mount Kilimanjaro alongside the Climb 4 Rare team, she was inspired to use her love of adventure to help children with rare diseases. As a Campaign Director for Climb 4 Rare, Ashley plans community hikes, fundraising campaigns, and adventure trips that not only raise money for the cause, but also build a community that cares. Whether climbing mountains or teaching teenagers, Ashley loves a good challenge . . . and is excited to take on an even bigger one: helping children with rare diseases.",
   },
 ];
 
