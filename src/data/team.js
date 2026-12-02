@@ -64,7 +64,7 @@ export const strategicAdvisoryBoard = [
   {
     name: "Jeremy Grant",
     role: "Strategic Advisor",
-    img: null,
+    img: '/images/team/Jeremy_bio.jpg',
     bio: null
   },
 ];
