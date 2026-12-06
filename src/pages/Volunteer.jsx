@@ -58,25 +58,36 @@ const opportunities = [
 
 const upcomingDates = [
   {
-    month: "OCT",
-    day: "16",
-    category: "Dinner",
+    month: "JAN",
+    day: "21",
+    category: "Blanket Drive",
     color: "#e25275",
-    title: "Dinner at Ronald McDonald House",
+    title: "Phippen's Blanket Drive",
     time: "6:00 PM MDT",
-    location: "Ronald McDonald House • Downtown Salt Lake City",
+    location: "TBD",
     desc: "Help make the evening creative, relaxed and fun.",
     chips: ["Set up stations", "Activity support"],
   },
   {
-    month: "DEC",
-    day: "21",
+    month: "JAN",
+    day: "22",
     category: "Dinner",
     color: "#ed774a",
     title: "Together at the Table",
     time: "6:00 PM MDT",
-    location: "Primary Children's Hospital • Salt Lake City",
+    location: "Ronald McDonald House • Downtown Salt Lake City",
     desc: "Help CRDA provide a warm holiday-season dinner and one less thing for hospital families to worry about.",
+    chips: ["Meal setup", "Serve families", "Light cleanup"],
+  },
+  {
+    month: "DEC",
+    day: "1",
+    category: "Festival",
+    color: "#41B596",
+    title: "Bright and Sunshiny Days",
+    time: "6:00 PM MDT",
+    location: "TBD",
+    desc: "Bright and Sunshiny Days CRDA is creating a joyful, elegant tree inspired by the small moments of comfort and hope that carry families through their darkest days. The blankets beneath it will share that same warmth and care.",
     chips: ["Meal setup", "Serve families", "Light cleanup"],
   },
 ];
@@ -140,7 +151,7 @@ export default function Volunteer() {
             </p>
           </div>
 
-          {/* Quick links */}
+          {/* Quick links
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-8">
             {quickLinks.map(({ icon: Icon, color, eyebrow, title, href }) => (
               <a
@@ -164,11 +175,12 @@ export default function Volunteer() {
                 </span>
               </a>
             ))}
-          </div>
+          </div> */}
+
         </div>
       </section>
 
-      {/* Current Opportunities */}
+      {/* Current Opportunities
       <section id="opportunities" className="py-12 max-w-5xl mx-auto px-6 md:px-16">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
           <div>
@@ -248,7 +260,7 @@ export default function Volunteer() {
             </div>
           ))}
         </div>
-      </section>
+      </section> */}
 
       {/* Upcoming Volunteer Dates */}
       <section id="dates" className="py-12 bg-gray-50">
@@ -258,7 +270,7 @@ export default function Volunteer() {
               <p className="eyebrow">In-Person Service</p>
               <h2 className="h2-std mb-0">Upcoming volunteer dates</h2>
             </div>
-            <span className="text-3xl font-bold text-gray-300">2026</span>
+            <span className="text-3xl font-bold text-gray-300">2027</span>
           </div>
 
           <div className="flex flex-col divide-y divide-gray-200 bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
